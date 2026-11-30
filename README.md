@@ -80,7 +80,7 @@ Standard library only. Every judgment is tagged `verified` (quoted from the post
 
 ## Provenance and authorship
 
-I wrote the requirements, architecture and tests, and directed AI coding agents (Claude Code and Codex) to write the code. This repository is extracted and rewritten from a larger private system, not the running code itself: the scheduler, approval workflow, application-preparation features and personal profile data were left out, and the profile, boards and postings here are synthetic. It reads public data only and has no application or outreach code.
+Implementation and tests were substantially written by AI coding agents (Claude Code, Codex); I defined the requirements and architecture, directed the work, and reviewed and accepted the results. This repository is extracted and rewritten from a larger private operational system, not the running code itself: the scheduler, approval workflow, application-preparation features and personal profile data were left out, and the profile, boards and postings here are synthetic. It reads public data only and has no application or outreach code.
 
 ## License
 
@@ -90,4 +90,4 @@ MIT
 
 ## About this project
 
-This repository is a **public reference implementation**; the larger operational system it was extracted from is private and not published here. Implementation was substantially AI-assisted (Claude Code and Codex) under my requirements, design direction, testing and review; see [authorship and verification notes](https://github.com/cjn119-ui/ai-engineering-portfolio/blob/main/docs/contributions.md). Part of my [AI engineering portfolio](https://github.com/cjn119-ui/ai-engineering-portfolio) ([site](https://cjn119-ui.github.io/ai-engineering-portfolio/)).
+This repository is a **public reference implementation**; the larger operational system it was extracted from is private and not published here. Part of my [AI engineering portfolio](https://github.com/cjn119-ui/ai-engineering-portfolio) ([site](https://cjn119-ui.github.io/ai-engineering-portfolio/)).
